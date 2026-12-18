@@ -50,7 +50,7 @@ Then open `Rainfall_Prediction_with_ML.ipynb` and run the notebook cells.
 
 This repository preserves the supplied notebook. Before treating its reported scores as a reliable estimate of real-world performance, review the data-splitting and preprocessing order. Resampling, imputation, encoding, feature selection, and other learned preprocessing steps should be fitted using training data only (ideally through a scikit-learn pipeline) and then applied to the held-out test data. This helps prevent data leakage and overly optimistic evaluation.
 
-## Tools
+## Tools & Packages
 
 Python, Jupyter Notebook, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, XGBoost, CatBoost, LightGBM, and MLxtend.
 
